@@ -1,0 +1,113 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  padding: 0 13% 0 13%;
+}
+
+body {
+  height: 100vh;
+  background-color: hsl(210, 46%, 95%);
+  font-family: "Barlow Semi Condensed", sans-serif;
+  padding-top: 10%;
+}
+@media (min-width: 48rem) {
+  .grid-container {
+    display: grid;
+    gap: 28px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    /* grid-template-columns: repeat(auto-fit, minmax(5rem, 1fr)); */
+    /* grid-template-columns: repeat(4, 1fr); */
+    grid-template-areas:
+      "card1 card1 card2 card3"
+      "card4 card5 card5 card3";
+    background-color: hsl(210, 46%, 95%);
+  }
+}
+
+.card {
+  padding: 27px 30px 40px 30px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  min-width: auto;
+  align-items: start;
+  gap: 25px;
+}
+
+.card-1 {
+  grid-area: card1;
+  color: white;
+  background-color: hsl(263, 55%, 52%);
+  box-shadow: 2.5rem 3rem 2.5rem -2.5rem hsla(217, 19%, 35%, 0.25);
+  background-image: url(bg-pattern-quotation.svg);
+  background-repeat: no-repeat;
+  background-position: top 0 right 20%;
+  background-size: 6.5rem;
+}
+
+.card-2 {
+  grid-area: card2;
+  color: white;
+  background-color: hsl(217, 19%, 35%);
+}
+
+.card-3 {
+  grid-area: card3;
+  background-color: hsl(0, 0%, 100%);
+}
+
+.card-4 {
+  grid-area: card4;
+  background-color: rgb(255, 255, 255);
+}
+
+.card-5 {
+  grid-area: card5;
+  background-color: hsl(219, 29%, 14%);
+  color: white;
+}
+
+.name {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.name div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.9rem;
+}
+img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+.card-1 img {
+  border: 2px solid rgb(150, 102, 170);
+}
+.card-5 img {
+  border: 2px solid rgb(150, 102, 170);
+}
+.first-p {
+  font-size: 1.13rem;
+  font-weight: bold;
+}
+
+.second-p {
+  font-size: 0.73rem;
+  color: rgb(170, 169, 169);
+  line-height: 17px;
+  font-weight: 20px;
+  font-weight: lighter;
+}
+
+h6 {
+  color: rgb(197, 193, 193);
+}
