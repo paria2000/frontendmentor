@@ -8,17 +8,19 @@ html {
   font-size: 16px;
   padding: 0 13% 0 13%;
 }
-
+:root {
+  --my-gap: 2rem;
+}
 body {
   height: 100vh;
   background-color: hsl(210, 46%, 95%);
   font-family: "Barlow Semi Condensed", sans-serif;
-  padding-top: 10%;
+  padding-top: 7%;
 }
 @media (min-width: 48rem) {
   .grid-container {
     display: grid;
-    gap: 28px;
+    gap: var(--my-gap);
     grid-template-columns: 1fr 1fr 1fr 1fr;
     /* grid-template-columns: repeat(auto-fit, minmax(5rem, 1fr)); */
     /* grid-template-columns: repeat(4, 1fr); */
@@ -34,9 +36,9 @@ body {
   border-radius: 8px;
   display: flex;
   flex-direction: column;
-  min-width: auto;
   align-items: start;
   gap: 25px;
+  margin-block-end: 7px;
 }
 
 .card-1 {
@@ -58,18 +60,18 @@ body {
 
 .card-3 {
   grid-area: card3;
-  background-color: hsl(0, 0%, 100%);
+  background-color: mintcream;
 }
 
 .card-4 {
   grid-area: card4;
-  background-color: rgb(255, 255, 255);
+  background-color: whitesmoke;
 }
 
 .card-5 {
   grid-area: card5;
   background-color: hsl(219, 29%, 14%);
-  color: white;
+  color: rgb(233, 231, 231);
 }
 
 .name {
